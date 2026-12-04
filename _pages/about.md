@@ -23,7 +23,7 @@ I work on **optimization methods for neural network training**, combining algori
 
 Before my PhD, I completed a master's in Robotics at EPFL and a bachelor's in Electrical Engineering at the University of Sarajevo.
 
-[Email](mailto:hanka.goralija@epfl.ch) · [GitHub](https://github.com/hankagor) · [LinkedIn](https://www.linkedin.com/in/hanka-goralija-434242206/) · [CV](/CV.pdf)
+[Email](mailto:hanka.goralija@epfl.ch) · [Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&user=xMSXrvAAAAAJ) · [GitHub](https://github.com/hankagor) · [LinkedIn](https://www.linkedin.com/in/hanka-goralija-434242206/) · [CV](/CV.pdf)
 
 <div class="olympiad-section">
   <div class="olympiad-content">
